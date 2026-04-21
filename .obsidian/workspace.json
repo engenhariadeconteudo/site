@@ -1,0 +1,193 @@
+{
+  "main": {
+    "id": "f392c51dc4edd2da",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d47e9bfc4eb8a55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70918b4bf769ffd1",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6c0f99950ab41580",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d7f4de152f5a9ff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a5700ec628c6dc2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "cdeb9eb55b022c8c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "dbeeaada2cd87cb6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 384.5
+  },
+  "right": {
+    "id": "437b1ea3e3662fd4",
+    "type": "split",
+    "children": [
+      {
+        "id": "6f67eae46fd91376",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "72d03f5cc315f061",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "04bb7781acf9dc4d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "e9474538378fb9bd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d1c61e7f06c66bf9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "70918b4bf769ffd1",
+  "lastOpenFiles": [
+    "arquetetura_do_projeto/Orquestrador_Central_-_Sistema_Multi-Agente.md",
+    "arquetetura_do_projeto/Equipe_de_Gesão_de_Projetos/TechLeadGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Gesão_de_Projetos/ScrumMasterTechGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Gesão_de_Projetos/ProductOwnerGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Gesão_de_Projetos/Equipe_de_Gesão_de_Projetos.md",
+    "arquetetura_do_projeto/Equipe_de_Gesão_de_Projetos/EmpreendiusIA.md",
+    "arquetetura_do_projeto/Equipe_de_Gesão_de_Projetos/AgileScrumGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/VisualDesignOpsGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/Stack_Tecnológico.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/SaaSArchitectGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/ResponsivoGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/Equipe_de_Desenvolvedores.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/Engine-LP-Qualidade-Maxima-IA.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/DevPlannerGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/DevOpsStackGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/DevExecutorGPT.md",
+    "arquetetura_do_projeto/Equipe_de_Desenvolvedores/AstroStackGPT.md",
+    "arquetetura_do_projeto/Equipe_da_Documentação/RepoCreditsAdderGPT.md",
+    "arquetetura_do_projeto/Equipe_da_Documentação/ReadmeGenGPT.md",
+    "arquetetura_do_projeto/Equipe_da_Documentação/ObsidianArchitectGPT.md",
+    "arquetetura_do_projeto/Equipe_da_Documentação/Equipe_da_Documentação.md",
+    "arquetetura_do_projeto/RELATÓRIO_DE_CONECTIVIDADE_ORQUESTRADOR.md",
+    "arquetetura_do_projeto/RELATÓRIO_DE_VALIDAÇÃO_DE_LINKS.md",
+    "Passo_a_passo para criar um projeto.md",
+    "Etapa_00 - OMNIVIS - Índice Central e Mapa de Navegação.md",
+    "Nota Relevante 2.md"
+  ]
+}
